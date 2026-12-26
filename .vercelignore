@@ -1,0 +1,9 @@
+.git
+.venv
+.env
+.env.*
+__pycache__
+*.pyc
+chat_sessions.json
+sains.ipynb
+97a72c06-c06d-49df-9961-88465b1208b2.py
